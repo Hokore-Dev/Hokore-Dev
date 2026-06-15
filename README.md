@@ -18,9 +18,6 @@
 #### 🚧 What I'm building
 
 - ⚡ **[claude-usage-bar](https://github.com/Hokore-Dev/claude-usage-bar)** — your Claude usage in the macOS menu bar: session & weekly limits, color-coded icon, threshold alerts. Native SwiftUI.
-- 🍳 **다요리 (DaYori)** — iOS recipe manager that turns Instagram / cookbook recipes into a tidy shelf *(in private beta)*
-- 📚 **다읽음 (Daileum)** — Korean reading-log app: re-reads, notes, quote cards, social *(in private beta)*
-- 🤖 **multi-agent-app-studio** — command-driven, multi-agent mobile-app dev infrastructure *(in design)*
 
 #### 🧩 Out in the open
 
