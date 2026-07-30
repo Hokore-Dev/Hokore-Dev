@@ -34,7 +34,3 @@
   <img height="165" src="https://streak-stats.demolab.com/?user=Hokore-Dev&hide_border=true" alt="Minjun's GitHub streak" />
 </a>
 
-#### 🤝 Connect
-
-- 𝕏 &nbsp;[@hokore_](https://twitter.com/hokore_)
-- ✉️ &nbsp;haminjun0@gmail.com
