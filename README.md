@@ -3,7 +3,7 @@
 **게임 클라이언트와 실시간 공연 시스템을 개발합니다.**
 애니팡3 · 유니버스 · XOCIETY · VR 노래방 싱룸 · 버추얼 아이돌 MW:MEU
 
-📂 **포트폴리오와 기술 블로그** — https://minjunha.pages.dev
+📂 **포트폴리오와 기술 블로그** — [minjunha.pages.dev](https://minjunha.pages.dev/?utm_source=github&utm_medium=profile)
 💼 **LinkedIn** — https://www.linkedin.com/in/minjunha/
 
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
@@ -23,7 +23,7 @@
 - 📖 **[UnityNovelEngine](https://github.com/Hokore-Dev/UnityNovelEngine)** — 노벨 게임 제작용 Unity 프레임워크
 - ⚡ **[sparkbar](https://github.com/Hokore-Dev/sparkbar)** — Claude 사용량을 macOS 메뉴 막대에 보여 주는 SwiftUI 앱
 
-회사에서 만든 작업은 비공개라 [포트폴리오](https://minjunha.pages.dev/projects/)에 화면·영상과 함께 정리했습니다.
+회사에서 만든 작업은 비공개라 [포트폴리오](https://minjunha.pages.dev/projects/?utm_source=github&utm_medium=profile)에 화면·영상과 함께 정리했습니다.
 
 #### 📊 GitHub
 
